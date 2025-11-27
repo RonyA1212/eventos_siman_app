@@ -21,4 +21,3 @@ class CategoriaCubit extends Cubit<CategoriaState>{
   }
 
 }
-
